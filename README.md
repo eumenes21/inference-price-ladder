@@ -22,6 +22,8 @@ List price per 1 million tokens, standard tier, taken from the OpenAI and Anthro
 | `02_price_ratio_by_lab.sql` | Highest and lowest output price at each lab, and the ratio between them |
 | `03_monthly_cost_per_billion_tokens.sql` | What 1 billion output tokens a month costs on each model |
 
+Query 3 does not apply the Claude Haiku 5.5 prompt-size condition, so its $500 figure holds only for prompts of 100,000 tokens or fewer.
+
 ## How to run
 
 The queries are plain SQL and were run in SQLite.
